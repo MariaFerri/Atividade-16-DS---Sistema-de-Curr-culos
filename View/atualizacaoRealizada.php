@@ -1,0 +1,1 @@
+<div class='w3-container'><h3>Atualização realizada com sucesso!</h3><a href='principal.php'>Voltar</a></div>

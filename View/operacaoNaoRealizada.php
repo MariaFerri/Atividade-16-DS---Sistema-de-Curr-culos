@@ -1,0 +1,1 @@
+<div class='w3-container'><h3>Operação não realizada.</h3><a href='principal.php'>Voltar</a></div>

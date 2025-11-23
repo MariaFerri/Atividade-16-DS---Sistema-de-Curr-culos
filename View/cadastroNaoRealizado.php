@@ -1,0 +1,1 @@
+<div class='w3-container'><h3>Cadastro não realizado.</h3><a href='login.php'>Voltar</a></div>
